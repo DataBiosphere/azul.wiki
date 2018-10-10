@@ -1,4 +1,4 @@
-> **NOTE:** This is just a rough draft.
+## Version 0 (Draft 1)
 
 ### Data Models
 
