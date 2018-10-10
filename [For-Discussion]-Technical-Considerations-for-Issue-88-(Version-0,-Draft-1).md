@@ -1,4 +1,4 @@
-## Version 0 (Draft 1)
+## Version 0, Draft 1
 
 ### Data Models
 
