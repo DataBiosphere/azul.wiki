@@ -1,5 +1,3 @@
-# Operator Notes
-
 - ***Strongly recommend*** that you install smartgit [https://www.syntevo.com/smartgit/download/](https://www.syntevo.com/smartgit/download/)
 - Ask to join the `Azul Operators` group on DataBiosphere via Slack
 - Confirm access to Gitlab:
