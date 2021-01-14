@@ -1,4 +1,4 @@
-- ***Strongly recommend*** that you install smartgit [https://www.syntevo.com/smartgit/download/](https://www.syntevo.com/smartgit/download/)
+- It is ***strongly recommend*** that you install smartgit [https://www.syntevo.com/smartgit/download/](https://www.syntevo.com/smartgit/download/)
 - Ask to join the `Azul Operators` group on DataBiosphere via Slack
 - Confirm access to Gitlab:
     1. Add your SSH key to your user account on Gitlab under the `Settings/SSH Keys` panel
