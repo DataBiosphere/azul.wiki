@@ -21,7 +21,7 @@
 
 - Standardizing Remote Repository Names
 
-   If the name of the remote repository on GitHub is set to `origin` it is recommended to rename the repository to `github`. Run:
+   If the name of the remote repository on GitHub is set to `origin` it is recommended to rename the remote repository to `github`. Run:
    ```bash
    git remote rename origin github
    ```
@@ -35,6 +35,7 @@
         fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.prod/*
    ```
 - Review Counts
+
     When verifying accuracy of the `review count` label, search for the string `hannes-ucsc requested` on the PR page. Make sure to check for comments that indicate if a review count was not bumped.
 
 - Reindexing Dev
