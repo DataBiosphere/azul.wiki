@@ -19,8 +19,22 @@
     = [up to date]        issues/amar/2653-es-2-slow -> gitlab.dcp2.dev/issues/amar/2653-es-2-slow`
     ```
 
-- Review Counts
+- Standardizing Remote Repository Names
 
+   If the name of the remote repository on GitHub is set to `origin` it is recommended to rename the repository to `github`. Run:
+   ```bash
+   git remote rename origin github
+   ```
+   Add the gitlab instances to the local working copy's `.git/config` file using:
+   ```
+   [remote "gitlab.dcp2.dev"]
+        url = git@ssh.gitlab.dev.singlecell.gi.ucsc.edu:ucsc/azul.git
+        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.dev/*
+   [remote "gitlab.dcp2.prod"]
+        url = git@ssh.gitlab.azul.data.humancellatlas.org:ucsc/azul.git
+        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.prod/*
+   ```
+- Review Counts
     When verifying accuracy of the `review count` label, search for the string `hannes-ucsc requested` on the PR page. Make sure to check for comments that indicate if a review count was not bumped.
 
 - Reindexing Dev
@@ -28,3 +42,14 @@
     A timeout of the reindex build does not necessarily indicate a failure. Ultimately the queues are the authoritative source of truth for whether the build passes or fails.
 
     If the non-failed queues contain messages...wait, if failed queues contains messages, remove the messages from the failed queue, dump them into a file (`scripts/manage_queues.py dump -h`), open a issue on GitHub and attach the file to the issue.
+
+- Git aliases
+   Add these to the `~/.gitconfig` file:
+   ```
+   [alias]
+   # https://www.atlassian.com/blog/git/advanced-git-aliases
+   # For a local branch to the remote branch
+   prv = reset --hard @{U}
+   # For auto-squashing and rebasing
+   prsq = "!f() { GIT_SEQUENCE_EDITOR=: git rebase -i --autosquash ${1:-develop}; }; f" 
+   ```
