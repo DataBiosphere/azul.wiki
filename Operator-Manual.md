@@ -54,3 +54,6 @@
    # For auto-squashing and rebasing
    prsq = "!f() { GIT_SEQUENCE_EDITOR=: git rebase -i --autosquash ${1:-develop}; }; f" 
    ```
+- Handing off PR to new Operator
+   Use this [filter](https://github.com/DataBiosphere/azul/pulls?q=is%3Apr+is%3Aopen+reviewed-by%3Ahannes-ucsc+review%3Aapproved) on the
+   PR page to select the approved PRs then assign to the next operator.
