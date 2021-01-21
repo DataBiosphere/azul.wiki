@@ -55,6 +55,12 @@
    # For auto-squashing and rebasing
    prsq = "!f() { GIT_SEQUENCE_EDITOR=: git rebase -i --autosquash ${1:-develop}; }; f" 
    ```
+- Push Errors
+
+   Errors can occur when pushing to the develop branch, ensure that the branch you would like to merge in is rebased on develop, and 
+   has completed its CI pipeline. If there is only one approval (from the primary reviewer) an operator may approve a PR that does not    
+   belong to them, indicate this within the [review summary.](https://github.com/DataBiosphere/azul/pull/2646#pullrequestreview-572818767)
+
 - Handing off PR to new Operator
 
    Use this [filter](https://github.com/DataBiosphere/azul/pulls?q=is%3Apr+is%3Aopen+reviewed-by%3Ahannes-ucsc+review%3Aapproved) on the
