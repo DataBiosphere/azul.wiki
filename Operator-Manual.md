@@ -65,3 +65,15 @@
 
    Use this [filter](https://github.com/DataBiosphere/azul/pulls?q=is%3Apr+is%3Aopen+reviewed-by%3Ahannes-ucsc+review%3Aapproved) on the
    PR page to select the approved PRs then assign to the next operator.
+
+- Slot Commitment Management
+
+   When performing a reindex on `dev`, or `prod` we purchase a BigQuery slot commitment in order to reduce cost.
+   From the `Reservation` tab in the [BigQuery Console](https://console.cloud.google.com/bigquery/). Press `Buy Slots`, for number of slots
+   we currently use `100` slots, no additional features/changes of the slots are required.
+
+   Next from the `Reservations` tab allocate `100` slots to the `default` reservation.
+
+   Next from the `Assignments` tab create an assignment of the reservation to the google cloud project that is used by the stage. 
+   You may need to start typing within the search box for selecting the `Oraganization`, currently there is an error within the UI.
+   
