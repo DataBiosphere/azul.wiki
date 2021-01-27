@@ -9,8 +9,17 @@
     ssh -T git@ssh.gitlab.dev.singlecell.gi.ucsc.edu
     Welcome to GitLab, @amarjandu!
     ```
-
-    3. Confirm access to fetch branches
+     3. Add the gitlab instances to the local working copy's `.git/config` file using:
+    
+    ```bash
+    [remote "gitlab.dcp2.dev"]
+        url = git@ssh.gitlab.dev.singlecell.gi.ucsc.edu:ucsc/azul
+        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.dev/*
+    [remote "gitlab.dcp2.prod"]
+        url = git@ssh.gitlab.azul.data.humancellatlas.org:ucsc/azul.git
+        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.prod/*
+    ```
+    4. Confirm access to fetch branches
 
     ```bash
     git fetch -v gitlab.dcp2.dev
@@ -25,15 +34,7 @@
    ```bash
    git remote rename origin github
    ```
-   Add the gitlab instances to the local working copy's `.git/config` file using:
-   ```
-   [remote "gitlab.dcp2.dev"]
-        url = git@ssh.gitlab.dev.singlecell.gi.ucsc.edu:ucsc/azul.git
-        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.dev/*
-   [remote "gitlab.dcp2.prod"]
-        url = git@ssh.gitlab.azul.data.humancellatlas.org:ucsc/azul.git
-        fetch = +refs/heads/*:refs/remotes/gitlab.dcp2.prod/*
-   ```
+
 - Review Counts
 
     When verifying accuracy of the `review count` label, search for the string `hannes-ucsc requested` on the PR page. Make sure to check for comments that indicate if a review count was not bumped.
@@ -76,4 +77,8 @@
 
    Next from the `Assignments` tab create an assignment of the reservation to the google cloud project that is used by the stage. 
    You may need to start typing within the search box for selecting the `Oraganization`, currently there is an error within the UI.
-   
+
+- Using `sandbox` Label
+
+   The operator sets `sandbox` label on a PR before pushing the PR branch to Gitlab. If the resulting sandbox build passes the PR is merged 
+   and the label stays on. If the build fails the label is removed. Only one un-merged PR should have the label.
