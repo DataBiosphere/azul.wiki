@@ -84,6 +84,7 @@
    and the label stays on. If the build fails the label is removed. Only one un-merged PR should have the label.
 
 - Failure on `sandbox` IT
+
    If a failure is observed in the integration test while running a sandbox PR, an operator should do minor failure triage. Determine if the 
    failure could have been caused by the changes in the PR, if so, there is no need to open up a new ticket. Bounce PR back to in progress 
    column and notify author of failure (provide a link?)
