@@ -83,12 +83,12 @@
    The operator sets `sandbox` label on a PR before pushing the PR branch to Gitlab. If the resulting sandbox build passes the PR is merged 
    and the label stays on. If the build fails the label is removed. Only one un-merged PR should have the label.
 
-- Failure on `sandbox` IT
+- Failures on `sandbox` IT
 
    If a failure is observed in the integration test while running a sandbox PR, an operator should do minor failure triage. Determine if the 
    failure could have been caused by the changes in the PR, if so, there is no need to open up a new ticket. Bounce PR back to in progress 
-   column and notify author of failure (provide a link?)
+   column and notify author of failure (provide a link?).
 
-   In other occasions when the failure might be uncommon, or irregular it is suggested to open a new ticket describing the failure. This 
-   type of failures tend to solve themselves on the second/third run of the IT job. While the the operator has discretion on whether or not 
-   to open up a ticket, it is important to record unusual failures to determine their frequency. 
+   In other occasions when the failure might be uncommon or irregular, it's suggested to open a new ticket describing the failure. These 
+   types of infrequent failures tend to solve themselves on the second/third run of the IT job. While the the operator has discretion on 
+   whether or not to open a new ticket, it is important to record unusual failures to determine their eventual frequency. 
