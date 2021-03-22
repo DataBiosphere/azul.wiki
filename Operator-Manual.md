@@ -109,7 +109,7 @@ $ rm azul-notifications_fail-dev.json
    Next from the `Reservations` tab allocate `100` slots to the `default` reservation.
 
    Next from the `Assignments` tab create an assignment of the reservation to the google cloud project that is used by the stage. 
-   You may need to start typing within the search box for selecting the `Oraganization`, currently there is an error within the UI.
+   You may need to start typing within the search box for selecting the `Organization`, currently there is an error within the UI.
 
 - Using `sandbox` Label
 
@@ -118,10 +118,11 @@ $ rm azul-notifications_fail-dev.json
 
 - Failures on `sandbox` IT
 
-   If a failure is observed in the integration test while running a sandbox PR, an operator should do minor failure triage. Determine if the 
-   failure could have been caused by the changes in the PR, if so, there is no need to open up a new ticket. Bounce PR back to in progress 
-   column and notify author of failure (provide a link?).
+   If a failure is observed in the integration test while running a sandbox PR, an operator should do minor failure triage. First, check if
+   the PR has the `reindex` tag. If so, run an early reindex and see if that resolves the failure. If not, determine if the 
+   failure could have been caused by the changes in the PR. If so, there is no need to open up a new ticket. Bounce the PR back to the 
+   "In progress" column and notify the author of the failure and ideally provide a link.
 
    In other occasions when the failure might be uncommon or irregular, it's suggested to open a new ticket describing the failure. These 
    types of infrequent failures tend to solve themselves on the second/third run of the IT job. While the the operator has discretion on 
-   whether or not to open a new ticket, it is important to record unusual failures to determine their eventual frequency. 
+   whether or not to open a new ticket, it is important to record unusual failures to determine their eventual frequency.
