@@ -126,3 +126,9 @@ $ rm azul-notifications_fail-dev.json
    In other occasions when the failure might be uncommon or irregular, it's suggested to open a new ticket describing the failure. These 
    types of infrequent failures tend to solve themselves on the second/third run of the IT job. While the the operator has discretion on 
    whether or not to open a new ticket, it is important to record unusual failures to determine their eventual frequency.
+
+- Chain shortening 
+
+   For the blocked PR, change the target branch to develop, rebase on develop using `--onto`, and
+   drop any `drop!` commits related to having Travis run on chained the PR. If rebasing is not 
+   straightforward, let the PR author handle it. Last, remove the blocking relationship.
