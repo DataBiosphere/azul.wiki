@@ -141,5 +141,7 @@ $ rm azul-notifications_fail-dev.json
 
    Before any changes are applied, stop the instance (do not terminate) and create a snapshot of its EBS volume. Edit 
    `terraform/gitlab/gitlab.tf.json.template.py`, updating the versions of the docker images for `gitlab-ce` and `gitlab-runner`. Then 
-   `_select dev.gitlab`, `cd` to `terraform/gitlab`, and `make apply`. If GitLab isn't back online in the next 10 minutes or so, contact
-   Hannes.
+   `_select dev.gitlab`, `cd` to `terraform/gitlab`, and `make apply`. It may be necessary to set `CI_COMMIT_REF_NAME=develop` to work 
+   around `check_branch`.
+   
+   The GitLab instance should be online again in 10 minutes or so. If it takes substantially longer, contact the lead.
