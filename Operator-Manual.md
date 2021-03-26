@@ -129,6 +129,17 @@ $ rm azul-notifications_fail-dev.json
 
 - Chain shortening 
 
-   For the blocked PR, change the target branch to develop, rebase on develop using `--onto`, and
-   drop any `drop!` commits related to having Travis run on chained the PR. If rebasing is not 
-   straightforward, let the PR author handle it. Last, remove the blocking relationship.
+   For the blocked PR, change the target branch to develop, rebase on develop using `--onto`, and drop any `drop!` commits related to having
+   Travis run on chained the PR. If rebasing is not straightforward, let the PR author handle it. Last, remove the blocking relationship.
+
+- Upgrading GitLab
+
+   Occasionally it fall on the operator to upgrade the Azul GitLab instance.  If the current major version in `n` and the latest available 
+   major version is greater than `n+1` (i.e. upgrading directly to the latest version would skip one or more major versions) then multiple 
+   successive upgrades must be made, such that successive upgrades never skip a major version. For example, if the current version is 13.x.y
+   and the latest available version is 15.x.y, then one would first upgrade to 14.x.y and then repeat the process to upgrade to 15.x.y.
+
+   Before any changes are applied, stop the instance (do not terminate) and create a snapshot of its EBS volume. Edit 
+   `terraform/gitlab/gitlab.tf.json.template.py`, updating the versions of the docker images for `gitlab-ce` and `gitlab-runner`. Then 
+   `_select dev.gitlab`, `cd` to `terraform/gitlab`, and `make apply`. If GitLab isn't back online in the next 10 minutes or so, contact
+   Hannes.
