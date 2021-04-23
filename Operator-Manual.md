@@ -149,4 +149,5 @@ $ rm azul-notifications_fail-dev.json
 - Running `make requirements_update`
 
    The operator can run `make requirements_update` when a PR contains [R] tag and the transitive dependencies have become outdated. The 
-   changes can be committed separately with a title like `Updated transitive dependencies`.
+   changes can be [committed separately]( https://github.com/DataBiosphere/azul/issues/2899#issuecomment-804508017) with a title like: 
+   ```[R] Update requirements```. 
