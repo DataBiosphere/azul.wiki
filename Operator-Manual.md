@@ -145,3 +145,8 @@ $ rm azul-notifications_fail-dev.json
    around `check_branch`.
    
    The GitLab instance should be online again in 10 minutes or so. If it takes substantially longer, contact the lead.
+
+- Running `make requirements_update`
+
+   The operator can run `make requirements_update` when a PR contains [R] tag and the transitive dependencies have become outdated. The 
+   changes can be committed separately with a title like `Updated transitive dependencies`.
