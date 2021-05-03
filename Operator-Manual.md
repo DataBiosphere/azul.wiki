@@ -1,33 +1,8 @@
 ## Notes
 
-While dev is configured to index TDR snapshot hca_dev_20201203___20201210, reindexing it will produce four failed notifications:
+While dev is configured to index TDR snapshot hca_dev_20201203___20210426, reindexing will produce some expected failed notifications.
+Refer to https://github.com/DataBiosphere/azul/labels/expected for details on the subgraphs that are known to fail. 
 
-```
-$ python scripts/manage_queues.py dump --delete azul-notifications_fail-dev azul-notifications_fail-dev.json
-2021-02-23 10:01:19,091 INFO    MainThread: Found credentials in environment variables.
-2021-02-23 10:01:19,484 INFO    MainThread: Writing messages from queue 'https://queue.amazonaws.com/122796619775/azul-notifications_fail-dev' to file 'azul-notifications_fail-dev.json'
-2021-02-23 10:01:19,920 INFO    MainThread: Wrote 4 messages
-2021-02-23 10:01:19,920 INFO    MainThread: Finished writing 'azul-notifications_fail-dev.json'
-2021-02-23 10:01:19,920 INFO    MainThread: Removing messages from queue 'https://queue.amazonaws.com/122796619775/azul-notifications_fail-dev'
-$ cat azul-notifications_fail-dev.json | jq '.messages[].Body.notification.match'
-{
-  "bundle_uuid": "c12a6ca2-3234-5182-ad0b-f8c2fb881ab5",
-  "bundle_version": "2020-12-03T00:00:01.000000Z"
-}
-{
-  "bundle_uuid": "ae338c4e-650f-545b-8631-3c8d755aa2f9",
-  "bundle_version": "2020-12-03T00:00:01.000000Z"
-}
-{
-  "bundle_uuid": "40733888-3b9f-500e-84fd-1a18a64aadbe",
-  "bundle_version": "2020-12-03T00:00:01.000000Z"
-}
-{
-  "bundle_uuid": "9d0f5cd1-0ef6-5eed-8dd7-f15d36a34185",
-  "bundle_version": "2020-12-03T00:00:01.000000Z"
-}
-$ rm azul-notifications_fail-dev.json
-```
 
 ## Manual
 
