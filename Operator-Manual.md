@@ -135,4 +135,4 @@ Continuous integration environments (Gitlab, Travis) may need a Github token to 
 
 (https://docs.github.com/en/github/getting-started-with-github/types-of-github-accounts#personal-user-accounts)
 
-Only Hannes knows the Github password of the bot account but any member of the group can request the password to be reset. All members will receive the password reset email.
+Only Hannes knows the Github password of the bot account but any member of the group can request the password to be reset. All members will receive the password reset email. Hannes and Trevor know the 2FA recovery codes. Hannes sent them to Trevor via Slack on 05/11/2021.
