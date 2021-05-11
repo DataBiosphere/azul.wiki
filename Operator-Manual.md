@@ -126,3 +126,13 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
    The operator can run `make requirements_update` when a PR contains [R] tag and the transitive dependencies have become outdated. The 
    changes can be [committed separately]( https://github.com/DataBiosphere/azul/issues/2899#issuecomment-804508017) with a title like: 
    ```[R] Update requirements```. 
+
+## Github bot account
+
+Continuous integration environments (Gitlab, Travis) may need a Github token to access Github's API. To avoid using a personal access token tied to any particular developer's account, we created a Google Group called `azul-group@ucsc.edu` of which Hannes and Trevor are owners. We then used that group email to register a bot account in Github. Apparently that's ok:
+
+> User accounts are intended for humans, but you can give one to a robot, such as a continuous integration bot, if necessary.
+
+(https://docs.github.com/en/github/getting-started-with-github/types-of-github-accounts#personal-user-accounts)
+
+Only Hannes knows the Github password of the bot account but any member of the group can request the password to be reset. All members will receive the password reset email.
