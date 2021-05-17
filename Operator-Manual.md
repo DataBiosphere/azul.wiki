@@ -102,6 +102,10 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
    types of infrequent failures tend to solve themselves on the second/third run of the IT job. While the the operator has discretion on 
    whether or not to open a new ticket, it is important to record unusual failures to determine their eventual frequency.
 
+- Failures during reindex
+
+   The status of the queues should be checked after a reindex. Use `python/manage_queues.py` to identify any failed messages. If failed messages are found, triage against expected failures from existing issues, create new issues for unexpected failures, ping people on the Slack channel `#dcp2` about those issues, and finally clear the fail queues so they are empty for the next reindexing.
+
 - Chain shortening 
 
    For the blocked PR, change the target branch to develop, rebase on develop using `--onto`, and drop any `drop!` commits related to having
