@@ -104,7 +104,9 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
 
 - Failures during reindex
 
-   The status of the queues should be checked after a reindex. Use `python scripts/manage_queues.py` to identify any failed messages. If failed messages are found, triage against expected failures from existing issues, create new issues for unexpected failures, ping people on the Slack channel `#dcp2` about those issues, and finally clear the fail queues so they are empty for the next reindexing.
+   The status of the queues should be checked after a reindex. Use `python scripts/manage_queues.py` to identify any failed messages. If failed messages are found, document the failures within the PR that added the changes, triage against expected failures from existing issues, create new issues for unexpected failures, ping people on the Slack channel `#dcp2` about those issues, and finally clear the fail queues so they are empty for the next reindexing.
+
+   For an example of how to document failures within a PR click [here.](https://github.com/DataBiosphere/azul/pull/3050#issuecomment-840033931). 
 
 - Chain shortening 
 
