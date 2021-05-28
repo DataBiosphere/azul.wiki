@@ -110,8 +110,8 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
 
 - Chain shortening 
 
-   For the blocked PR, change the target branch to develop, rebase on develop using `--onto`, and drop any `drop!` commits related to having
-   Travis run on chained the PR. If rebasing is not straightforward, let the PR author handle it. Last, remove the blocking relationship.
+   For the blocked PR, change the target branch to develop and rebase on develop using `--onto`. If rebasing is not straightforward, 
+   let the PR author handle it. Last, remove the blocking relationship.
 
 - Upgrading GitLab
 
