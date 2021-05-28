@@ -66,9 +66,11 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
    ```
 - Push Errors
 
-   Errors can occur when pushing to the develop branch, ensure that the branch you would like to merge in is rebased on develop, and 
-   has completed its CI pipeline. If there is only one approval (from the primary reviewer) an operator may approve a PR that does not    
-   belong to them, indicate this within the [review summary.](https://github.com/DataBiosphere/azul/pull/2646#pullrequestreview-572818767)
+   If an error occurs when pushing to the develop branch, ensure that the branch you would like to merge in is rebased on develop and 
+   has completed its CI pipeline. If there is only one approval (from the primary reviewer) an operator may approve a PR that does not
+   belong to them. If the PR has no approvals (for example, it belongs to the primary reviewer), the  operator may approve the PR and
+   seek out another team member to perform the second needed review.
+   When making such a pro-forma review, indicate this within the review summary ([example](https://github.com/DataBiosphere/azul/pull/2646#pullrequestreview-572818767))
 
 - Handing off PR to new Operator
 
