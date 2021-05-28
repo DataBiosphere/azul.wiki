@@ -133,6 +133,11 @@ Refer to https://github.com/DataBiosphere/azul/labels/expected for details on th
    changes can be [committed separately]( https://github.com/DataBiosphere/azul/issues/2899#issuecomment-804508017) with a title like: 
    ```[R] Update requirements```. 
 
+- Reindexing prod
+
+   To prevent prod from going down longer than necessary when merging a PR that requires a reindex, preemptively cancel the integration test
+   before it runs, and run `early_reindex`.
+
 ## Github bot account
 
 Continuous integration environments (Gitlab, Travis) may need a Github token to access Github's API. To avoid using a personal access token tied to any particular developer's account, we created a Google Group called `azul-group@ucsc.edu` of which Hannes and Trevor are owners. We then used that group email to register a bot account in Github. Apparently that's ok:
