@@ -12,8 +12,8 @@ Getting started as operator
 
   #. Confirm SSH access to the gitlab instance::
 
-     ssh -T git@ssh.gitlab.dev.singlecell.gi.ucsc.edu
-     Welcome to GitLab, @amarjandu!
+         ssh -T git@ssh.gitlab.dev.singlecell.gi.ucsc.edu
+         Welcome to GitLab, @amarjandu!
 
   #. Add the gitlab instances to the local working copy's ``.git/config`` file using::
 
@@ -26,10 +26,10 @@ Getting started as operator
 
   #. Confirm access to fetch branches::
 
-     git fetch -v gitlab.dcp2.dev
-     From ssh.gitlab.dev.singlecell.gi.ucsc.edu:ucsc/azul
-     = [up to date]        develop                    -> gitlab.dcp2.dev/develop
-     = [up to date]        issues/amar/2653-es-2-slow -> gitlab.dcp2.dev/issues/amar/2653-es-2-slow`
+         git fetch -v gitlab.dcp2.dev
+         From ssh.gitlab.dev.singlecell.gi.ucsc.edu:ucsc/azul
+         = [up to date]        develop                    -> gitlab.dcp2.dev/develop
+         = [up to date]        issues/amar/2653-es-2-slow -> gitlab.dcp2.dev/issues/amar/2653-es-2-slow`
 
 * Standardize remote repository names. If the name of the remote repository on
   GitHub is set to ``origin`` rename the remote repository to ``github``. Run::
@@ -188,7 +188,7 @@ pipeline. If there is only one approval (from the primary reviewer) an operator
 may approve a PR that does not belong to them. If the PR has no approvals (for
 example, it belongs to the primary reviewer), the  operator may approve the PR
 and seek out another team member to perform the second needed review. When
-making such a pro-forma review, indicate this within the review summary `example`_
+making such a pro-forma review, indicate this within the review summary (`example`_).
 
 .. _example: https://github.com/DataBiosphere/azul/pull/2646#pullrequestreview-572818767
 
