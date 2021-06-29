@@ -53,8 +53,8 @@ Testing a PR in the ``sandbox``
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 The operator sets ``sandbox`` label on a PR before pushing the PR branch to
-Gitlab. If the resulting sandbox build passes the PR is merged and the label
-stays on. If the build fails the label is removed. Only one un-merged PR should
+Gitlab. If the resulting sandbox build passes, the PR is merged and the label
+stays on. If the build fails, the label is removed. Only one un-merged PR should
 have the label.
 
 If the tests fail while running a sandbox PR, an operator should do minor
@@ -74,7 +74,7 @@ Triaging ``sandbox`` failures
 
 * Determine if the failure could have been caused by the changes in the PR. If
   so, there is no need to open up a new ticket. Bounce the PR back to the "In
-  progress" column and notify the author of the failure and ideally provide a link.
+  progress" column and notify the author of the failure. Ideally provide a link.
 
 * When the failure is something uncommon or irregular, open a new ticket
   describing the failure. These types of infrequent failures tend to solve
@@ -92,7 +92,8 @@ messages. If failed messages are found
 - document the failures within the PR that added the changes
 - triage against expected failures from existing issues
 - create new issues for unexpected failures
-- ping people on the Slack channel ``#dcp2`` about those issues and finally
+- link each failure you document to their respective issue
+- ping people on the Slack channel ``#dcp2`` about those issues, and finally
 - clear the fail queues so they are empty for the next reindexing
 
 For an example of how to document failures within a PR `click here`_.
