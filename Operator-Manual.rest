@@ -10,6 +10,7 @@ Getting started as operator
 * Ask to join the ``Azul Operators`` Github permissions group on DataBiosphere via Slack
 
 * Confirm access to Gitlab:
+
   #. Add your SSH key to your user account on Gitlab under the "Settings/SSH Keys" panel
 
   #. Confirm SSH access to the gitlab instance::
