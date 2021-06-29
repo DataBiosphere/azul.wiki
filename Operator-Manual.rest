@@ -175,6 +175,8 @@ To do a promotion:
 
        git push gitlab.dcp2.dev
 
+#. Monitor reindex and check / triage any failures.
+
 
 Trouble shooting
 ----------------
