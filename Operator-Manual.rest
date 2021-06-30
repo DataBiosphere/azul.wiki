@@ -145,7 +145,7 @@ To do a promotion:
 
 #. Check the ``prod`` branch for hotfixes. If there are changes on ``dev`` that
    permanently solve the issues, revert the hotfix on ``prod``. Check the
-   contributing guide of specifics on procedure.
+   contributing guide for specifics on procedure.
 
 #. ::
 
