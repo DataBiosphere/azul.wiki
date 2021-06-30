@@ -67,8 +67,6 @@ Triaging ``sandbox`` failures
   tag the operator should rerun ``make requirements_update``,
   `committing the changes separately`_ with a title like ``[R] Update requirements``.
 
-.. _committing the changes separately: https://github.com/DataBiosphere/azul/issues/2899#issuecomment-804508017
-
 * For integration test failures, check if the PR has the ``reindex`` tag. If so,
   running an early reindex may resolve the failure.
 
@@ -81,6 +79,8 @@ Triaging ``sandbox`` failures
   themselves on the second/third run of the IT job. While the the operator has
   discretion on whether or not to open a new ticket, it is important to record
   unusual failures to determine their eventual frequency.
+
+.. _committing the changes separately: https://github.com/DataBiosphere/azul/issues/2899#issuecomment-804508017
 
 Reindexing
 ^^^^^^^^^^
