@@ -226,3 +226,17 @@ Only Hannes knows the Github password of the bot account but any member of the
 group can request the password to be reset. All members will receive the
 password reset email. Hannes and Trevor know the 2FA recovery codes. Hannes sent
 them to Trevor via Slack on 05/11/2021.
+
+Handing over operator duties
+----------------------------
+
+#. Old operator must finish any merges in progress. The sandbox should be empty. The new operator should inherit a clean slate. This should be done before the first working day of the new operator's shift.
+
+#. Old operator must re-assign `all tickets in the approved column`_ to the new operator.
+
+#. Old operator must re-assign expected indexing failure tickets to the new operator, along with
+   ticket that tracks operator duties.
+
+#. New operator must ask to join the ``Azul Operators`` Github permissions group on DataBiosphere via Slack
+
+.. _all tickets in the approved column: https://github.com/DataBiosphere/azul/pulls?q=is%3Apr+is%3Aopen+reviewed-by%3Ahannes-ucsc+review%3Aapproved
