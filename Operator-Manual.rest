@@ -182,6 +182,16 @@ To do a promotion:
 #. Monitor reindex and check / triage any failures.
 
 
+Backporting from ``prod`` to ``develop``
+----------------------------------------
+
+To backport from ``prod`` to ``develop open a PR from the GitHub UI.
+When creating the PR the checklist can be trimmed to the section ``Primary reviewer``.
+Once the PR is approved from a peer, a merge commit with the title 
+``Merge branch 'prod' to develop`` can be pushed to the develop branch. Note that the 
+HEAD from the merge commit needs to be the same as the HEAD commit on the PR branch.
+
+
 Troubleshooting
 ---------------
 
