@@ -185,11 +185,15 @@ To do a promotion:
 Backporting from ``prod`` to ``develop``
 ----------------------------------------
 
-To backport from ``prod`` to ``develop open a PR from the GitHub UI.
-When creating the PR the checklist can be trimmed to the section ``Primary reviewer``.
-Once the PR is approved from a peer, a merge commit with the title 
-``Merge branch 'prod' to develop`` can be pushed to the develop branch. Note that the 
-HEAD from the merge commit needs to be the same as the HEAD commit on the PR branch.
+#. Open a PR from the GitHub UI
+
+#. Trim PR checklist to the section ``Primary reviewer``
+
+#. Get approval from a peer
+
+#. Push a merge commit titled ``Merge branch 'prod' to develop`` to the ``develop`` branch.
+
+**Note that the HEAD from the merge commit needs to be the same as the HEAD commit on the PR branch.**
 
 
 Troubleshooting
