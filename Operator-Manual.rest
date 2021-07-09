@@ -195,7 +195,7 @@ To do a promotion:
 
 #. ::
 
-       git push gitlab.dcp2.dev
+       git push gitlab.dcp2.prod
 
 #. Monitor reindex and check / triage any failures.
 
