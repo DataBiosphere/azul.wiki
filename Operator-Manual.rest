@@ -132,6 +132,24 @@ It may be necessary to set ``CI_COMMIT_REF_NAME=develop`` to work around
 The GitLab instance should be online again in 10 minutes or so. If it takes
 substantially longer, contact the lead.
 
+Adding snapshots to ``dev``
+^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+When adding a new snapshot to dev, the operator should also add the snapshot to sandbox, but with
+an appropriate prefix. 
+
+To determine the prefix:
+
+#. Go to `TDR dev in the Google Cloud Console`_. Authenticate with your burner account.
+
+#. Run queries such as ::
+
+       SELECT COUNT(*) FROM `broad-jade-dev-data.<SNAPSHOT_NAME>.links` where starts_with(links_id, '4') 
+
+   in order to find the shortest prefix that contains more than ~100 links. By convention, prefixes start with 42.
+
+.. _TDR dev in the Google Cloud Console: https://console.cloud.google.com/bigquery?project=broad-jade-dev-data
+
 Promoting to ``prod``
 ---------------------
 
