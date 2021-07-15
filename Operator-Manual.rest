@@ -200,7 +200,7 @@ To do a promotion:
 
 #. Monitor reindex and check / triage any failures.
 
-#. Issues/PRs that have been merged into the `prod` branch also need to be moved from the `dev` column to the `prod` column in Zenhub.
+#. On the Zenhub board, move the issues that were merged from the "dev" column to "prod".
 
 Backporting from ``prod`` to ``develop``
 ----------------------------------------
