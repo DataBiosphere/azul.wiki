@@ -154,9 +154,9 @@ To determine the prefix:
 Promoting to ``prod``
 ---------------------
 
-Promotions to ``prod`` should happen at a weekly cadence and at the request
-of the lead. Promote earlier in the week in order to triage any potential issues
-during reindexing.
+Promotions to ``prod`` should happen weekly on Wednesdays, at 3pm. We promote
+earlier in the week in order to triage any potential issues. during reindexing.
+We promote at 3pm to give a cushion of time in case anything goes wrong.
 
 To do a promotion:
 
