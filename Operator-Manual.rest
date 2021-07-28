@@ -155,7 +155,7 @@ Promoting to ``prod``
 ---------------------
 
 Promotions to ``prod`` should happen weekly on Wednesdays, at 3pm. We promote
-earlier in the week in order to triage any potential issues. during reindexing.
+earlier in the week in order to triage any potential issues during reindexing.
 We promote at 3pm to give a cushion of time in case anything goes wrong.
 
 To do a promotion:
