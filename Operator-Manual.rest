@@ -144,12 +144,12 @@ To determine the prefix:
 
 #. Run queries such as ::
 
-       SELECT COUNT(*) FROM `broad-jade-dev-data.<SNAPSHOT_NAME>.links` where starts_with(links_id, '4') 
+       SELECT COUNT(*) FROM `<TDR_PROJECT_NAME>.<SNAPSHOT_NAME>.links` where starts_with(links_id, '4') 
 
    in order to find the shortest prefix that yields 64 or more links (the amount
    required by the integration test). By convention, prefixes start with 42.
 
-.. _TDR dev in the Google Cloud Console: https://console.cloud.google.com/bigquery?project=broad-jade-dev-data
+.. _TDR dev in the Google Cloud Console: https://console.cloud.google.com/bigquery?project=platform-hca-dev
 
 Promoting to ``prod``
 ---------------------
