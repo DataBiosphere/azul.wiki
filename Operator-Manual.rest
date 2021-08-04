@@ -7,7 +7,13 @@ Getting started as operator
 
 .. _smartgit: https://www.syntevo.com/smartgit/download/
 
-* Ask to join the ``Azul Operators`` Github permissions group on DataBiosphere via Slack
+* Ask the lead via Slack to add you to the ``Azul Operators`` Github group on DataBiosphere
+
+* Ask the lead via Slack to give you Maintainer access to the Gitlab `dev` and `prod` instances
+
+* Ask the lead via Slack to give assign you the Owner role on the `hca-platform-prod` Google Cloud project
+
+* Ask Erich to give you developer-level access to the `hca-platform-prod` AWS account
 
 * Confirm access to Gitlab:
 
