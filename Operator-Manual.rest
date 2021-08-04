@@ -13,7 +13,7 @@ Getting started as operator
 
 * Ask the lead via Slack to give assign you the Owner role on the `hca-platform-prod` Google Cloud project
 
-* Ask Erich to give you developer-level access to the `hca-platform-prod` AWS account
+* Ask Erich Weiler (weiler@soe.ucsc.edu) via email to give you developer access to the `hca-platform-prod` AWS account
 
 * Confirm access to Gitlab:
 
