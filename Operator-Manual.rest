@@ -1,3 +1,5 @@
+**WARNING: Do not modify wiki until PR#3285 is merged**
+
 .. contents::
 
 Getting started as operator
